@@ -48,4 +48,10 @@ Around it, Python libraries take Ariane where artists work:
 - **Plain files.** A configuration is a folder of TOML files, versioned
   with the studio's code.
 
+## Made with Claude
+
+Ariane is co-developed with Claude (Claude Opus 5.5,
+`claude-opus-5-5`), Anthropic's model, through Claude Code: the
+tracker, the kit, its engines and its apps.
+
 🚧 Ariane is in active development. The repositories will open soon.
