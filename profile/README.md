@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo/ariane-dark.svg">
+    <img src="logo/ariane-light.svg" alt="Ariane" width="120">
+  </picture>
+</p>
+
 # Ariane
 
 **Production tracking for animation and VFX studios, and the pipeline
